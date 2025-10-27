@@ -1,9 +1,16 @@
-langchain 
-wikipedia 
-langchain-community 
+langchain
+wikipedia
+langchain-community
 langchain-openai
 langchain-anthropic
 python-dotenv
 pydantic
 duckduckgo-search
--U ddgs
+
+
+
+
+python -m venv venv
+source venv/bin/activate  # Linux/macOS
+venv\Scripts\activate     # Windows
+pip install -r requirements.tx
